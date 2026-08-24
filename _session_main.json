@@ -1,0 +1,12 @@
+﻿{
+    "tag":  "main",
+    "session_id":  "592afe90-2ea1-47a6-bdc5-485bbb545017",
+    "jsonl":  "C:\\Users\\lacsa\\.claude\\projects\\D--go-data-claude-run-bug633-frostline08-main\\592afe90-2ea1-47a6-bdc5-485bbb545017.jsonl",
+    "exit_code":  {
+                      "value":  0,
+                      "PSComputerName":  "localhost",
+                      "RunspaceId":  "66affe15-ca3e-4494-a15d-04b3d25505e1",
+                      "PSShowComputerName":  false
+                  },
+    "out":  "D:\\go-data-claude-run\\bug633-frostline08-main\\_claude_main.out.txt"
+}
